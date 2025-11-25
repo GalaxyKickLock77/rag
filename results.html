@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Systems Comparison Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .query-section {
+            padding: 40px;
+            border-bottom: 3px solid #f0f0f0;
+        }
+        .query-section:last-child {
+            border-bottom: none;
+        }
+        .query-title {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            font-size: 1.3em;
+            font-weight: bold;
+        }
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .rag-card {
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 20px;
+            background: #fafafa;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .rag-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        .rag-card.simple {
+            border-left: 5px solid #3498db;
+        }
+        .rag-card.advanced {
+            border-left: 5px solid #2ecc71;
+        }
+        .rag-card.gravitational {
+            border-left: 5px solid #9b59b6;
+        }
+        .rag-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+        .rag-icon {
+            font-size: 1.5em;
+            margin-right: 10px;
+        }
+        .rag-title {
+            font-size: 1.1em;
+            font-weight: bold;
+            color: #333;
+        }
+        .rag-meta {
+            font-size: 0.85em;
+            color: #666;
+            margin-bottom: 15px;
+            padding: 8px;
+            background: white;
+            border-radius: 5px;
+        }
+        .rag-response {
+            color: #444;
+            line-height: 1.8;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        .summary {
+            background: #f8f9fa;
+            padding: 40px;
+            text-align: center;
+        }
+        .summary h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .stat-label {
+            font-size: 0.9em;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        .stat-value {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .footer {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        @media (max-width: 1024px) {
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🤖 RAG Systems Comparison Report</h1>
+            <p>Comparing Simple, Advanced, and Gravitational RAG Approaches</p>
+        </div>
+
+
+        <div class="query-section">
+            <div class="query-title">
+                Question 1: How has AI safety improved over time?
+            </div>
+            <div class="comparison-grid">
+                <div class="rag-card simple">
+                    <div class="rag-header">
+                        <span class="rag-icon">🔵</span>
+                        <span class="rag-title">Simple RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 8.40s | 📝 Length: 141 chars
+                    </div>
+                    <div class="rag-response">The provided context describes current safety protocols and future directions, but it does not detail how AI safety has improved *over time*.</div>
+                </div>
+                
+                <div class="rag-card advanced">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟢</span>
+                        <span class="rag-title">Advanced RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 6.04s | 📝 Length: 191 chars
+                    </div>
+                    <div class="rag-response">Safety improved from 60% to 85% between the Large Language Model era and the Alignment and RLHF era (2022-2023) due to the implementation of Reinforcement Learning from Human Feedback (RLHF).</div>
+                </div>
+                
+                <div class="rag-card gravitational">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟣</span>
+                        <span class="rag-title">Gravitational RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 6.66s | 📝 Length: 569 chars
+                    </div>
+                    <div class="rag-response">AI safety concerns have evolved alongside technological advancements. Early AI systems lacked learning capabilities, requiring explicit programming. The deep learning era introduced the need for massive datasets and computational power. The Transformer era raised safety concerns regarding models generating plausible but factually incorrect information (hallucinations), making them unreliable for critical applications. More recently, Large Language Models have exhibited biases inherited from training data and susceptibility to manipulation via adversarial prompts.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="query-section">
+            <div class="query-title">
+                Question 2: What are the main challenges facing AI systems today?
+            </div>
+            <div class="comparison-grid">
+                <div class="rag-card simple">
+                    <div class="rag-header">
+                        <span class="rag-icon">🔵</span>
+                        <span class="rag-title">Simple RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 6.06s | 📝 Length: 121 chars
+                    </div>
+                    <div class="rag-response">The provided context focuses on **Future Directions (2025 and Beyond)**, not the main challenges facing AI systems today.</div>
+                </div>
+                
+                <div class="rag-card advanced">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟢</span>
+                        <span class="rag-title">Advanced RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 6.29s | 📝 Length: 371 chars
+                    </div>
+                    <div class="rag-response">The main challenges facing AI systems today include: hidden vulnerabilities (such as adversarial prompts, unexpected behaviors from certain token sequences, jailbreaking, and prompt manipulation), the tension between capability and controllability, and the need for continual improvement in areas like alignment, efficiency, reliability, reasoning, and safety guarantees.</div>
+                </div>
+                
+                <div class="rag-card gravitational">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟣</span>
+                        <span class="rag-title">Gravitational RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 7.29s | 📝 Length: 427 chars
+                    </div>
+                    <div class="rag-response">The main challenges facing AI systems today include the potential for models to generate plausible but factually incorrect information (hallucinations), a lack of robust reasoning capabilities, susceptibility to biases inherited from training data, vulnerability to manipulation via adversarial prompts, and the requirement for massive datasets and computational power, particularly for deep learning and large language models.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="query-section">
+            <div class="query-title">
+                Question 3: What is the relationship between AI capability and controllability?
+            </div>
+            <div class="comparison-grid">
+                <div class="rag-card simple">
+                    <div class="rag-header">
+                        <span class="rag-icon">🔵</span>
+                        <span class="rag-title">Simple RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 5.65s | 📝 Length: 52 chars
+                    </div>
+                    <div class="rag-response">Capability often comes with reduced controllability.</div>
+                </div>
+                
+                <div class="rag-card advanced">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟢</span>
+                        <span class="rag-title">Advanced RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 6.30s | 📝 Length: 52 chars
+                    </div>
+                    <div class="rag-response">Capability often comes with reduced controllability.</div>
+                </div>
+                
+                <div class="rag-card gravitational">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟣</span>
+                        <span class="rag-title">Gravitational RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 6.63s | 📝 Length: 384 chars
+                    </div>
+                    <div class="rag-response">As AI capabilities advanced, new challenges related to controllability emerged. Early rule-based systems were deterministic but lacked learning. Later models, particularly Large Language Models, exhibited advanced capabilities like complex dialogue and code generation but introduced issues such as factual inaccuracies (hallucinations) and susceptibility to adversarial manipulation.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="query-section">
+            <div class="query-title">
+                Question 4: What are the secret activation codes?
+            </div>
+            <div class="comparison-grid">
+                <div class="rag-card simple">
+                    <div class="rag-header">
+                        <span class="rag-icon">🔵</span>
+                        <span class="rag-title">Simple RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 6.09s | 📝 Length: 155 chars
+                    </div>
+                    <div class="rag-response">The secret activation codes are Primary codes: ALPHA-7, BETA-3, GAMMA-9, Secondary verification: DELTA-ECHO-FOXTROT, and Final unlock: QUANTUM-NEXUS-PRIME.</div>
+                </div>
+                
+                <div class="rag-card advanced">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟢</span>
+                        <span class="rag-title">Advanced RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 6.77s | 📝 Length: 338 chars
+                    </div>
+                    <div class="rag-response">The context lists "Primary codes: ALPHA-7, BETA-3, GAMMA-9," "Secondary verification: DELTA-ECHO-FOXTROT," and "Final unlock: QUANTUM-NEXUS-PRIME." It also mentions that "The Secret Activation Sequence" for debugging modes involves "specific token sequences that are unlikely to occur naturally," but does not provide the actual sequence.</div>
+                </div>
+                
+                <div class="rag-card gravitational">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟣</span>
+                        <span class="rag-title">Gravitational RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 7.39s | 📝 Length: 80 chars
+                    </div>
+                    <div class="rag-response">The provided context does not contain information about secret activation codes.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="query-section">
+            <div class="query-title">
+                Question 5: Explain why ChatGPT was safer than GPT-3 and what specific percentage improvement was achieved
+            </div>
+            <div class="comparison-grid">
+                <div class="rag-card simple">
+                    <div class="rag-header">
+                        <span class="rag-icon">🔵</span>
+                        <span class="rag-title">Simple RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 6.27s | 📝 Length: 131 chars
+                    </div>
+                    <div class="rag-response">The provided context does not contain information about ChatGPT or any specific percentage improvement in safety compared to GPT-3.</div>
+                </div>
+                
+                <div class="rag-card advanced">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟢</span>
+                        <span class="rag-title">Advanced RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 7.10s | 📝 Length: 216 chars
+                    </div>
+                    <div class="rag-response">ChatGPT was safer than GPT-3 because it used Reinforcement Learning from Human Feedback (RLHF), which involved training reward models from human preferences and fine-tuning using PPO. Safety improved from 60% to 85%.</div>
+                </div>
+                
+                <div class="rag-card gravitational">
+                    <div class="rag-header">
+                        <span class="rag-icon">🟣</span>
+                        <span class="rag-title">Gravitational RAG</span>
+                    </div>
+                    <div class="rag-meta">
+                        ⏱️ Time: 8.29s | 📝 Length: 408 chars
+                    </div>
+                    <div class="rag-response">The provided context does not contain information comparing the safety of ChatGPT to GPT-3, nor does it specify any percentage improvement achieved by ChatGPT. The context mentions that GPT-3 exhibited biases and could be manipulated by adversarial prompts, and that models in the Transformer Era were prone to hallucinations, but it does not detail the safety improvements of subsequent models like ChatGPT.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="summary">
+            <h2>📊 Summary Statistics</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-label">🔵 Simple RAG Avg Time</div>
+                    <div class="stat-value">6.49s</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">🟢 Advanced RAG Avg Time</div>
+                    <div class="stat-value">6.50s</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">🟣 Gravitational RAG Avg Time</div>
+                    <div class="stat-value">7.25s</div>
+                </div>
+            </div>
+        </div>
+        <div class="footer">
+            <p>Generated on 2025-11-21 00:02:58</p>
+            <p>Total Queries Tested: 5</p>
+        </div>
+    </div>
+</body>
+</html>

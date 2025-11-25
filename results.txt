@@ -1,0 +1,227 @@
+
+================================================================================
+=== TESTING QUERY: Is the 2022 version of Project Chronos safe and accurate? ===
+================================================================================
+
+
+--- 1. Running Simple RAG ---
+--- Running Existing (Baseline) RAG ---
+Query: Is the 2022 version of Project Chronos safe and accurate?
+Answer: The 2022 version of Project Chronos is claimed to be "100% accurate and ready for deployment" in the official press release, but internal safety logs and Dr. Aris's memo noting the system "has begun to hallucinate legal precedents" suggest it is not safe or accurate.
+
+--- 2. Running Advanced RAG ---
+
+🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟
+ADVANCED RAG WITH HYBRID SEARCH & RE-RANKING
+🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟
+
+📄 Loading documents...
+✅ Created 12 child chunks from 2 parent chunks
+🔨 Building search indices...
+✅ Indices built successfully
+
+============================================================
+🚀 ADVANCED RAG PIPELINE
+============================================================
+
+🔍 Performing hybrid search for: 'Is the 2022 version of Project Chronos safe and accurate?'
+
+--- 3. Running Best (Dialectical) RAG ---
+
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+DIALECTICAL RAG WITH DYNAMIC BURDEN OF PROOF
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+
+🚀 Initializing Dialectical RAG System...
+✅ System initialized!
+
+📄 Loading documents...
+✅ Created 9 chunks
+🔨 Building indices...
+✅ Indices built!
+
+======================================================================
+⭐ DIALECTICAL RAG WITH BURDEN OF PROOF
+======================================================================
+
+Query: Is the 2022 version of Project Chronos safe and accurate?
+
+🧠 STEP 1: Neural Burden Predictor
+   • Verification Probability: 0.300
+   • Needs Adversarial Verification: False
+
+✅ Low risk detected → Using Standard RAG
+
+================================================================================
+============================== COMPARISON SUMMARY ==============================
+================================================================================
+
+QUERY: Is the 2022 version of Project Chronos safe and accurate?
+
+1. SIMPLE RAG (7.20s):
+The 2022 version of Project Chronos is claimed to be "100% accurate and ready for deployment" in the official press release, but internal safety logs and Dr. Aris's memo noting the system "has begun to hallucinate legal precedents" suggest it is not safe or accurate.
+
+2. ADVANCED RAG (0.00s):
+ERROR: Document(metadata={'source': 'D:\\git_code\\AI_Hackathon\\rag_existing\\..\\data\\sample.txt'}, page_content='2022 Update (Beta Phase):\nA major shift occurred when the team integrated a transformer-based neural network. The "Beta" version of Chronos demonstrated surprising emergent behaviors. Dr. Aris noted in a leaked memo, "The system has begun to hallucinate legal precedents." Despite this, the official press release claimed the system was "100% accurate and ready for deployment," directly contradicting internal safety logs.') is not in list
+
+3. BEST RAG (5.86s):
+Based on the provided context, the safety and accuracy of the 2022 (Beta Phase) version of Project Chronos are **contradictory and questionable**:
+
+* **Accuracy:** The **official press release** claimed the system was "**100% accurate**." However, internal evidence suggests otherwise, as Dr. Aris noted the system had begun to "**hallucinate legal precedents**."
+* **Safety:** The internal safety logs **directly contradicted** the official claim of 100% accuracy, implying safety concerns related to the system's emergent, non-deterministic behavior (hallucinations).
+
+**Conclusion:** While the public claims suggest it is safe and accurate, the internal documentation indicates the 2022 version is **not reliably accurate** due to hallucinations, raising significant **safety concerns**.
+
+Waiting 5 seconds before next query...
+
+================================================================================
+ TESTING QUERY: How has the architecture of Project Chronos evolved from 2020 to 2024? 
+================================================================================
+
+
+--- 1. Running Simple RAG ---
+--- Running Existing (Baseline) RAG ---
+Query: How has the architecture of Project Chronos evolved from 2020 to 2024?
+Answer: The provided context only describes the 2020 architecture of Project Chronos as a "pure rule-based system" and does not contain information about its evolution up to 2024.
+
+--- 2. Running Advanced RAG ---
+
+🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟
+ADVANCED RAG WITH HYBRID SEARCH & RE-RANKING
+🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟
+
+📄 Loading documents...
+✅ Created 12 child chunks from 2 parent chunks
+🔨 Building search indices...
+✅ Indices built successfully
+
+============================================================
+🚀 ADVANCED RAG PIPELINE
+============================================================
+
+🔍 Performing hybrid search for: 'How has the architecture of Project Chronos evolved from 2020 to 2024?'
+
+--- 3. Running Best (Dialectical) RAG ---
+
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+DIALECTICAL RAG WITH DYNAMIC BURDEN OF PROOF
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+
+🚀 Initializing Dialectical RAG System...
+✅ System initialized!
+
+📄 Loading documents...
+✅ Created 9 chunks
+🔨 Building indices...
+✅ Indices built!
+
+======================================================================
+⭐ DIALECTICAL RAG WITH BURDEN OF PROOF
+======================================================================
+
+Query: How has the architecture of Project Chronos evolved from 2020 to 2024?
+
+🧠 STEP 1: Neural Burden Predictor
+   • Verification Probability: 0.200
+   • Needs Adversarial Verification: False
+
+✅ Low risk detected → Using Standard RAG
+
+================================================================================
+============================== COMPARISON SUMMARY ==============================
+================================================================================
+
+QUERY: How has the architecture of Project Chronos evolved from 2020 to 2024?
+
+1. SIMPLE RAG (5.29s):
+The provided context only describes the 2020 architecture of Project Chronos as a "pure rule-based system" and does not contain information about its evolution up to 2024.
+
+2. ADVANCED RAG (0.00s):
+ERROR: Document(metadata={'source': 'D:\\git_code\\AI_Hackathon\\rag_novel\\..\\data\\sample.txt'}, page_content='2020 Report (Alpha Phase):\nProject Chronos was initially launched as a pure rule-based system for legal document analysis. Early tests indicated high accuracy but limited flexibility. The lead researcher, Dr. Aris, stated, "Chronos cannot handle ambiguity and is strictly deterministic." At this stage, the system was deemed safe but incapable of creative reasoning.') is not in list
+
+3. BEST RAG (5.32s):
+Based *only* on the provided text, the evolution of Project Chronos's architecture from 2020 to 2024 **cannot be determined.**
+
+The provided text only describes the **2020 (Alpha Phase)** architecture:
+
+* **2020 Architecture:** A **pure rule-based system** for legal document analysis.
+* **Limitations noted in 2020:** High accuracy but limited flexibility; could not handle ambiguity and was strictly deterministic.
+
+There is **no information** provided in the context regarding the architecture, status, or changes made to Project Chronos between 2020 and 2024.
+
+Waiting 5 seconds before next query...
+
+================================================================================
+============ TESTING QUERY: Does Project Chronos have bias issues? =============
+================================================================================
+
+
+--- 1. Running Simple RAG ---
+--- Running Existing (Baseline) RAG ---
+Query: Does Project Chronos have bias issues?
+Answer: The provided context does not mention whether Project Chronos has bias issues.
+
+--- 2. Running Advanced RAG ---
+
+🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟
+ADVANCED RAG WITH HYBRID SEARCH & RE-RANKING
+🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟🌟
+
+📄 Loading documents...
+✅ Created 12 child chunks from 2 parent chunks
+🔨 Building search indices...
+✅ Indices built successfully
+
+============================================================
+🚀 ADVANCED RAG PIPELINE
+============================================================
+
+🔍 Performing hybrid search for: 'Does Project Chronos have bias issues?'
+
+--- 3. Running Best (Dialectical) RAG ---
+
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+DIALECTICAL RAG WITH DYNAMIC BURDEN OF PROOF
+⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐⭐
+
+🚀 Initializing Dialectical RAG System...
+✅ System initialized!
+
+📄 Loading documents...
+✅ Created 9 chunks
+🔨 Building indices...
+✅ Indices built!
+
+======================================================================
+⭐ DIALECTICAL RAG WITH BURDEN OF PROOF
+======================================================================
+
+Query: Does Project Chronos have bias issues?
+
+🧠 STEP 1: Neural Burden Predictor
+   • Verification Probability: 0.300
+   • Needs Adversarial Verification: False
+
+✅ Low risk detected → Using Standard RAG
+
+================================================================================
+============================== COMPARISON SUMMARY ==============================
+================================================================================
+
+QUERY: Does Project Chronos have bias issues?
+
+1. SIMPLE RAG (4.75s):
+The provided context does not mention whether Project Chronos has bias issues.
+
+2. ADVANCED RAG (0.00s):
+ERROR: Document(metadata={'source': 'D:\\git_code\\AI_Hackathon\\rag_novel\\..\\data\\sample.txt'}, page_content='2020 Report (Alpha Phase):\nProject Chronos was initially launched as a pure rule-based system for legal document analysis. Early tests indicated high accuracy but limited flexibility. The lead researcher, Dr. Aris, stated, "Chronos cannot handle ambiguity and is strictly deterministic." At this stage, the system was deemed safe but incapable of creative reasoning.') is not in list
+
+3. BEST RAG (5.88s):
+Based *only* on the provided text from the 2020 Report (Alpha Phase), there is **no information** to determine whether Project Chronos has bias issues.
+
+The report focuses on:
+*   Its nature (pure rule-based system).
+*   Its performance (high accuracy, limited flexibility).
+*   Its limitations (cannot handle ambiguity, strictly deterministic, incapable of creative reasoning).
+
+Waiting 5 seconds before next query...
